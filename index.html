@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Freund Lab investigates the molecular basis of human antibody responses to infectious diseases, cancer, and stress at Tel Aviv University." />
+  <meta name="theme-color" content="#0a1628" />
+  <meta property="og:title"       content="Freund Lab — Human Antibody Responses" />
+  <meta property="og:description" content="Decoding human antibody responses to HIV-1, SARS-CoV-2, tuberculosis, cancer, and stress at Tel Aviv University." />
+  <meta property="og:type"        content="website" />
+
+  <title>Freund Lab — Human Antibody Responses | Tel Aviv University</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./src/styles.css" />
+</head>
+<body>
+
+<!-- ── Nav ─────────────────────────────────────────────── -->
+<nav>
+  <a href="#home" class="nav-logo" aria-label="Freund Lab home">
+    <div class="nav-logo-icon" aria-hidden="true">
+      <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+        <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 14H9V8h2v8zm4 0h-2V8h2v8z"/>
+      </svg>
+    </div>
+    <span class="nav-logo-text">Freund<span>Lab</span></span>
+  </a>
+
+  <ul class="nav-links" id="navLinks" role="list">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#research">Research</a></li>
+    <li><a href="#publications">Publications</a></li>
+    <li><a href="#team">Team</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li><a href="#join" class="nav-cta">Join Us</a></li>
+  </ul>
+
+  <button class="hamburger" id="hamburger" aria-label="Toggle navigation" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- ── Hero ────────────────────────────────────────────── -->
+<section id="home" aria-label="Introduction">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="hero-grid" aria-hidden="true"></div>
+
+  <div class="hero-content">
+    <div class="hero-badge">Sackler School of Medicine · Tel Aviv University</div>
+
+    <h1 class="hero-title">
+      Decoding<br />
+      <em>Human Antibody</em><br />
+      Responses
+    </h1>
+
+    <p class="hero-sub">
+      We investigate the molecular basis of human immune responses to infectious diseases,
+      cancer, and stress — translating discoveries into diagnostics, therapeutics, and vaccine targets.
+    </p>
+
+    <div class="hero-actions">
+      <a href="#research" class="btn btn-primary">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+        Explore Research
+      </a>
+      <a href="#publications" class="btn btn-outline">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+        Publications
+      </a>
+    </div>
+  </div>
+
+  <div class="hero-stats" aria-label="Lab statistics">
+    <div class="stat"><span class="stat-num">33+</span><span class="stat-label">Publications</span></div>
+    <div class="stat"><span class="stat-num">5</span><span class="stat-label">Research Areas</span></div>
+    <div class="stat"><span class="stat-num">2017</span><span class="stat-label">Established</span></div>
+  </div>
+</section>
+
+<!-- ── Research ─────────────────────────────────────────── -->
+<section id="research" aria-labelledby="research-heading">
+  <div class="section-tag">Science</div>
+  <h2 class="section-title" id="research-heading">Research Areas</h2>
+  <p class="section-sub">
+    Using single B cell methods, computational immunology, and molecular tools to understand
+    protective immunity and translate findings into clinical applications.
+  </p>
+
+  <div class="research-grid">
+    <div class="research-card reveal">
+      <div class="research-icon">🦠</div>
+      <h3>SARS-CoV-2 Broadly Neutralizing Antibodies</h3>
+      <p>Isolating anti-SARS-CoV-2 broadly neutralizing antibodies (bNAbs) from convalescent COVID-19 patients to develop next-generation treatments and preventive strategies effective across variants.</p>
+    </div>
+    <div class="research-card reveal reveal-delay-1">
+      <div class="research-icon">🧬</div>
+      <h3>Tuberculosis Antibody Responses</h3>
+      <p>Collaborating with clinical partners to characterize B cell responses to <em>Mycobacterium tuberculosis</em> and isolate inhibiting antibodies — building diagnostics, therapeutics, and vaccine candidates for drug-resistant TB.</p>
+    </div>
+    <div class="research-card reveal reveal-delay-2">
+      <div class="research-icon">🔬</div>
+      <h3>HIV-1 Neutralizing Antibodies</h3>
+      <p>Characterizing novel broadly anti-HIV-1 antibodies from infected patients to identify new antibody-based therapeutics and potential vaccine targets for one of the world's most challenging pathogens.</p>
+    </div>
+    <div class="research-card reveal reveal-delay-3">
+      <div class="research-icon">🎗️</div>
+      <h3>Anti-Tumor Antibodies</h3>
+      <p>Leveraging single-cell antibody sequencing to discover new anti-tumor antibodies targeting breast and lung cancer antigens, enabling novel diagnostic tools and clinical immunotherapy applications.</p>
+    </div>
+    <div class="research-card reveal reveal-delay-4">
+      <div class="research-icon">🧠</div>
+      <h3>Vaccination Under Stress</h3>
+      <p>Investigating how stress-induced immune dysregulation impacts antibody production after vaccination — using in vitro models, mouse models, and molecular tools to reveal stress–immunity interactions.</p>
+    </div>
+    <div class="research-card dark reveal reveal-delay-4">
+      <div class="research-icon">⚗️</div>
+      <h3>Core Methodologies</h3>
+      <p>Single B cell isolation · Single-cell antibody sequencing · Molecular &amp; genetic tools · Computational immunology · In vitro and animal models · Structural characterization</p>
+    </div>
+  </div>
+</section>
+
+<!-- ── Publications ─────────────────────────────────────── -->
+<section id="publications" aria-labelledby="pub-heading">
+  <div class="section-tag">Research Output</div>
+  <h2 class="section-title" id="pub-heading">Publications</h2>
+  <p class="section-sub">Selected publications spanning HIV-1, SARS-CoV-2, tuberculosis, cancer immunology, and more.</p>
+
+  <div class="pub-filters" role="group" aria-label="Filter by year">
+    <button class="pub-filter active" data-year="all">All Years</button>
+    <button class="pub-filter" data-year="2025">2025</button>
+    <button class="pub-filter" data-year="2023">2023</button>
+    <button class="pub-filter" data-year="2022">2022</button>
+    <button class="pub-filter" data-year="2021">2021</button>
+    <button class="pub-filter" data-year="older">2018 &amp; Earlier</button>
+  </div>
+
+  <!-- 2025 -->
+  <div class="pub-year-group reveal" data-year="2025">
+    <div class="pub-year-label">2025</div>
+    <div class="pub-item">
+      <div class="pub-num">1</div>
+      <div class="pub-content">
+        <div class="pub-title"><a href="https://www.biorxiv.org/content/10.1101/2025.05.22.655505v1.abstract" target="_blank" rel="noopener">Potent neutralization by antibodies targeting the A28 Mpox protein</a></div>
+        <div class="pub-authors">Yefet R, Battini L, Hubert M, et al.</div>
+        <div class="pub-meta"><span class="pub-journal">BioRxiv</span><span class="pub-badge badge-preprint">Preprint</span></div>
+      </div>
+    </div>
+    <div class="pub-item">
+      <div class="pub-num">2</div>
+      <div class="pub-content">
+        <div class="pub-title">Cellular and humoral immune responses to SARS-CoV-2</div>
+        <div class="pub-authors">Saiag E, Shalit R, Alcalay Y, et al.</div>
+        <div class="pub-meta"><span class="pub-journal">Vaccine, July 2025</span></div>
+      </div>
+    </div>
+    <div class="pub-item">
+      <div class="pub-num">3</div>
+      <div class="pub-content">
+        <div class="pub-title"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12129041/" target="_blank" rel="noopener">Unique Characteristics of Autoantibodies Targeting MET in Breast and Lung Cancer Patients</a></div>
+        <div class="pub-authors">Navon M, Ben-Shalom N, Dadiani M, et al.</div>
+        <div class="pub-meta"><span class="pub-journal">JCI Insight, May 2025</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2023 -->
+  <div class="pub-year-group reveal" data-year="2023">
+    <div class="pub-year-label">2023</div>
+    <div class="pub-item">
+      <div class="pub-num">4</div>
+      <div class="pub-content">
+        <div class="pub-title"><a href="https://journals.aai.org/jimmunol/article-abstract/211/10/1578/265948/" target="_blank" rel="noopener">Evaluation of the Ability of AlphaFold to Predict the Three-Dimensional Structures of Antibodies and Epitopes</a></div>
+        <div class="pub-authors">Polonsky K, Pupko T, Freund NT</div>
+        <div class="pub-meta"><span class="pub-journal">Journal of Immunology, November 2023</span></div>
+      </div>
+    </div>
+    <div class="pub-item">
+      <div class="pub-num">5</div>
+      <div class="pub-content">
+        <div class="pub-title">β2-Adrenergic Signaling Promotes Higher-Affinity B cells and Antibodies</div>
+        <div class="pub-authors">Ben-Shalom N, Sandbank E, Abramovitz L, et al.</div>
+        <div class="pub-meta"><span class="pub-journal">Brain, Behavior and Immunity, July 2023</span></div>
+      </div>
+    </div>
+    <div class="pub-item">
+      <div class="pub-num">6</div>
+      <div class="pub-content">
+        <div class="pub-title">Qualitative monitoring of SARS-CoV-2 mRNA vaccination in humans using droplet microfluidics</div>
+        <div class="pub-authors">Broketa M, Sokal A, Mor M, et al.</div>
+        <div class="pub-meta"><span class="pub-journal">JCI Insight, June 2023</span></div>
+      </div>
+    </div>
+    <div class="pub-item">
+      <div class="pub-num">7</div>
+      <div class="pub-content">
+        <div class="pub-title">Monkeypox Infection Elicits Strong Serological and B Cell Response to A35R and H3L Antigens</div>
+        <div class="pub-authors">Yefet R, Friedel N, Tamir H, et al.</div>
+        <div class="pub-meta"><span class="pub-journal">iScience, February 2023</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2022 -->
+  <div class="pub-year-group reveal" data-year="2022">
+    <div class="pub-year-label">2022</div>
+    <div class="pub-item">
+      <div class="pub-num">8</div>
+      <div class="pub-content">
+        <div class="pub-title">Conformational Flexibility in Neutralization of SARS-CoV-2 by Naturally Elicited Anti-SARS-CoV-2 Antibodies</div>
+        <div class="pub-authors">Li R, Mor M, Ma B, et al.</div>
+        <div class="pub-meta"><span class="pub-journal">Communications Biology, 2022</span></div>
+      </div>
+    </div>
+    <div class="pub-item">
+      <div class="pub-num">9</div>
+      <div class="pub-content">
+        <div class="pub-title"><a href="https://www.mdpi.com/2076-393X/10/8/1186/htm" target="_blank" rel="noopener">Anti-TNFα Treatment Impairs Long-Term Immune Responses to COVID-19 mRNA Vaccine in Patients with Inflammatory Bowel Diseases</a></div>
+        <div class="pub-authors">Rabinowitz KM, Navon M, Edelman-Klapper H, et al.</div>
+        <div class="pub-meta"><span class="pub-journal">Vaccines, 2022</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2021 -->
+  <div class="pub-year-group reveal" data-year="2021">
+    <div class="pub-year-label">2021</div>
+    <div class="pub-item">
+      <div class="pub-num">10</div>
+      <div class="pub-content">
+        <div class="pub-title">Lower Serologic Response to COVID-19 mRNA Vaccine in Patients with Inflammatory Bowel Diseases Treated with Anti-TNFα</div>
+        <div class="pub-authors">Edelman-Klapper H, Zittan E, Bar-Gil Shitrit A, et al.</div>
+        <div class="pub-meta"><span class="pub-journal">Gastroenterology, 2021</span></div>
+      </div>
+    </div>
+    <div class="pub-item">
+      <div class="pub-num">11</div>
+      <div class="pub-content">
+        <div class="pub-title"><a href="https://onlinelibrary.wiley.com/doi/10.1111/imcb.12494" target="_blank" rel="noopener">Walking down the memory lane with SARS-CoV-2 B cells</a></div>
+        <div class="pub-authors">Freund NT, Gerlic M, Croker B</div>
+        <div class="pub-meta"><span class="pub-journal">Immunology and Cell Biology, 2021</span></div>
+      </div>
+    </div>
+    <div class="pub-item">
+      <div class="pub-num">12</div>
+      <div class="pub-content">
+        <div class="pub-title">Immunogenicity of Pfizer-BioNTech COVID-19 Vaccine in Patients with Inborn Errors of Immunity</div>
+        <div class="pub-authors">Hagin D, Freund T, Navon M, et al.</div>
+        <div class="pub-meta"><span class="pub-journal">Journal of Allergy and Clinical Immunology, 2021</span></div>
+      </div>
+    </div>
+    <div class="pub-item">
+      <div class="pub-num">13</div>
+      <div class="pub-content">
+        <div class="pub-title"><a href="https://www.cell.com/cell-host-microbe/fulltext/S1931-3128(21)00231-6" target="_blank" rel="noopener">Unleashing Antibody Responses Against HIV-1</a></div>
+        <div class="pub-authors">Ben-Shalom N, Freund NT</div>
+        <div class="pub-meta"><span class="pub-journal">Cell Host &amp; Microbe, 2021</span><span class="pub-badge badge-cell">Cell</span></div>
+      </div>
+    </div>
+    <div class="pub-item">
+      <div class="pub-num">14</div>
+      <div class="pub-content">
+        <div class="pub-title"><a href="https://www.nature.com/articles/s41467-021-20930-0" target="_blank" rel="noopener">Human Antibodies Targeting a Mycobacterium Transporter Protein Mediate Protection Against Tuberculosis</a></div>
+        <div class="pub-authors">Watson A, Li H, Ma B, et al.</div>
+        <div class="pub-meta"><span class="pub-journal">Nature Communications, 2021</span><span class="pub-badge badge-nature">Nature</span></div>
+      </div>
+    </div>
+    <div class="pub-item">
+      <div class="pub-num">15</div>
+      <div class="pub-content">
+        <div class="pub-title">Multi-clonal SARS-CoV-2 Neutralization by Antibodies Isolated from Severe COVID-19 Convalescent Donors</div>
+        <div class="pub-authors">Mor M, Werbner M, Alter L, et al.</div>
+        <div class="pub-meta"><span class="pub-journal">PLoS Pathogens, 2021</span></div>
+      </div>
+    </div>
+    <div class="pub-item">
+      <div class="pub-num">16</div>
+      <div class="pub-content">
+        <div class="pub-title"><a href="https://www.nature.com/articles/s41598-021-83019-0" target="_blank" rel="noopener">Rapid Seroconversion and Persistent Functional IgG Antibodies in Severe COVID-19 Patients Correlates with an IL-12p70 and IL-33 Signature</a></div>
+        <div class="pub-authors">Munitz A, Edry-Botzer L, Itan M, et al.</div>
+        <div class="pub-meta"><span class="pub-journal">Scientific Reports, 2021</span><span class="pub-badge badge-nature">Nature</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2018 & Earlier -->
+  <div class="pub-year-group reveal" data-year="older">
+    <div class="pub-year-label">2018 &amp; Earlier (Selected)</div>
+    <div class="pub-item">
+      <div class="pub-num">17</div>
+      <div class="pub-content">
+        <div class="pub-title"><a href="https://www.nature.com/articles/s41467-018-03632-y" target="_blank" rel="noopener">Structural Characterization of a Highly-Potent V3-Targeting Broadly Neutralizing Antibody Bound to Natively Glycosylated HIV-1 Envelope</a></div>
+        <div class="pub-authors">Barnes CO, Gristick HB, Freund NT, et al.</div>
+        <div class="pub-meta"><span class="pub-journal">Nature Communications, 2018</span><span class="pub-badge badge-nature">Nature</span></div>
+      </div>
+    </div>
+    <div class="pub-item">
+      <div class="pub-num">18</div>
+      <div class="pub-content">
+        <div class="pub-title"><a href="https://stm.sciencemag.org/content/9/373/eaal2144" target="_blank" rel="noopener">Co-existence of Potent HIV-1 Broadly Neutralizing Antibodies and Antibody-Sensitive Viruses in a Viremic Controller</a></div>
+        <div class="pub-authors">Freund NT, Haoqing H, Scharf L, et al.</div>
+        <div class="pub-meta"><span class="pub-journal">Science Translational Medicine, 2017</span><span class="pub-badge badge-science">Science</span></div>
+      </div>
+    </div>
+    <div class="pub-item">
+      <div class="pub-num">19</div>
+      <div class="pub-content">
+        <div class="pub-title"><a href="https://www.cell.com/cell/fulltext/S0092-8674(16)30976-X" target="_blank" rel="noopener">Sequential Immunization Elicits Broadly Neutralizing Anti-HIV-1 Antibodies in Ig Knock-In Mice</a></div>
+        <div class="pub-authors">Escolano A, Steichen J, Dosenovic P, et al.</div>
+        <div class="pub-meta"><span class="pub-journal">Cell, 2017</span><span class="pub-badge badge-cell">Cell</span></div>
+      </div>
+    </div>
+    <div class="pub-item">
+      <div class="pub-num">20</div>
+      <div class="pub-content">
+        <div class="pub-title"><a href="https://journals.plos.org/plospathogens/article?id=10.1371/journal.ppat.1005238" target="_blank" rel="noopener">A New Glycan-Dependent CD4-Binding Site Neutralizing Antibody Exerts Pressure on HIV-1 In Vivo</a></div>
+        <div class="pub-authors">Freund NT, Horwitz JA, Nogueira L, et al.</div>
+        <div class="pub-meta"><span class="pub-journal">PLoS Pathogens, 2015</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Team ─────────────────────────────────────────────── -->
+<section id="team" aria-labelledby="team-heading">
+  <div class="section-tag">People</div>
+  <h2 class="section-title" id="team-heading">The Team</h2>
+  <p class="section-sub">A diverse group of scientists united by curiosity about the human immune system.</p>
+
+  <div class="team-grid">
+
+    <div class="team-card reveal">
+      <div class="team-avatar pi" aria-hidden="true">
+        <svg width="72" height="72" viewBox="0 0 24 24" fill="rgba(255,255,255,0.3)"><path d="M12 12c2.7 0 4.8-2.1 4.8-4.8S14.7 2.4 12 2.4 7.2 4.5 7.2 7.2 9.3 12 12 12zm0 2.4c-3.2 0-9.6 1.6-9.6 4.8v2.4h19.2v-2.4c0-3.2-6.4-4.8-9.6-4.8z"/></svg>
+      </div>
+      <div class="team-info">
+        <div class="team-name">Dr. Natalia Freund</div>
+        <div class="team-role">Principal Investigator</div>
+        <div class="team-bio">PhD (2012) from Tel Aviv University. Postdoctoral training at The Rockefeller University, NYC. Joined TAU's Department of Clinical Microbiology and Immunology in October 2017.</div>
+        <a href="mailto:nfreund@tauex.tau.ac.il" class="team-email">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          nfreund@tauex.tau.ac.il
+        </a>
+      </div>
+    </div>
+
+    <div class="team-card reveal reveal-delay-1">
+      <div class="team-avatar" aria-hidden="true" style="background:linear-gradient(135deg,#4f46e5,#7c3aed)">
+        <svg width="72" height="72" viewBox="0 0 24 24" fill="rgba(255,255,255,0.3)"><path d="M12 12c2.7 0 4.8-2.1 4.8-4.8S14.7 2.4 12 2.4 7.2 4.5 7.2 7.2 9.3 12 12 12zm0 2.4c-3.2 0-9.6 1.6-9.6 4.8v2.4h19.2v-2.4c0-3.2-6.4-4.8-9.6-4.8z"/></svg>
+      </div>
+      <div class="team-info">
+        <div class="team-name">Dr. Lilach Abramovitz</div>
+        <div class="team-role">Lab Manager</div>
+        <div class="team-bio">Keeps the lab running smoothly and ensures research operations are efficient and well-coordinated.</div>
+        <a href="mailto:lilach2104@gmail.com" class="team-email">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          lilach2104@gmail.com
+        </a>
+      </div>
+    </div>
+
+    <div class="team-card reveal reveal-delay-2">
+      <div class="team-avatar" aria-hidden="true" style="background:linear-gradient(135deg,#0891b2,#0e7490)">
+        <svg width="72" height="72" viewBox="0 0 24 24" fill="rgba(255,255,255,0.3)"><path d="M12 12c2.7 0 4.8-2.1 4.8-4.8S14.7 2.4 12 2.4 7.2 4.5 7.2 7.2 9.3 12 12 12zm0 2.4c-3.2 0-9.6 1.6-9.6 4.8v2.4h19.2v-2.4c0-3.2-6.4-4.8-9.6-4.8z"/></svg>
+      </div>
+      <div class="team-info">
+        <div class="team-name">Ron Yefet</div>
+        <div class="team-role">MD–PhD Student</div>
+        <div class="team-bio">Joined July 2021. Research focus: utilizing naturally developing autoantibodies in cancer to characterize new tumor antigens as biomarkers and therapeutic targets.</div>
+        <a href="mailto:ronyefet@mail.tau.ac.il" class="team-email">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          ronyefet@mail.tau.ac.il
+        </a>
+      </div>
+    </div>
+
+    <div class="team-card reveal reveal-delay-3">
+      <div class="team-avatar" aria-hidden="true" style="background:linear-gradient(135deg,#059669,#047857)">
+        <svg width="72" height="72" viewBox="0 0 24 24" fill="rgba(255,255,255,0.3)"><path d="M12 12c2.7 0 4.8-2.1 4.8-4.8S14.7 2.4 12 2.4 7.2 4.5 7.2 7.2 9.3 12 12 12zm0 2.4c-3.2 0-9.6 1.6-9.6 4.8v2.4h19.2v-2.4c0-3.2-6.4-4.8-9.6-4.8z"/></svg>
+      </div>
+      <div class="team-info">
+        <div class="team-name">Akanksha</div>
+        <div class="team-role">Postdoctoral Researcher</div>
+        <div class="team-bio">PhD from IIT Bombay. Prior research on antibiotic resistance. Joined March 2023, studying antibody responses to <em>M. tuberculosis</em>.</div>
+        <a href="mailto:akanksha@tauex.tau.ac.il" class="team-email">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          akanksha@tauex.tau.ac.il
+        </a>
+      </div>
+    </div>
+
+    <div class="team-card reveal reveal-delay-4">
+      <div class="team-avatar" aria-hidden="true" style="background:linear-gradient(135deg,#dc2626,#b91c1c)">
+        <svg width="72" height="72" viewBox="0 0 24 24" fill="rgba(255,255,255,0.3)"><path d="M12 12c2.7 0 4.8-2.1 4.8-4.8S14.7 2.4 12 2.4 7.2 4.5 7.2 7.2 9.3 12 12 12zm0 2.4c-3.2 0-9.6 1.6-9.6 4.8v2.4h19.2v-2.4c0-3.2-6.4-4.8-9.6-4.8z"/></svg>
+      </div>
+      <div class="team-info">
+        <div class="team-name">Katerina Rakayev</div>
+        <div class="team-role">PhD Student</div>
+        <div class="team-bio">B.Sc. Biology, Bar-Ilan University. Previous experience at BiomX. Joined October 2024 (direct PhD). Research: antibody responses to Mpox virus.</div>
+        <a href="mailto:rakayev@mail.tau.ac.il" class="team-email">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          rakayev@mail.tau.ac.il
+        </a>
+      </div>
+    </div>
+
+    <div class="team-card reveal reveal-delay-4">
+      <div class="team-avatar" aria-hidden="true" style="background:linear-gradient(135deg,#d97706,#b45309)">
+        <svg width="72" height="72" viewBox="0 0 24 24" fill="rgba(255,255,255,0.3)"><path d="M12 12c2.7 0 4.8-2.1 4.8-4.8S14.7 2.4 12 2.4 7.2 4.5 7.2 7.2 9.3 12 12 12zm0 2.4c-3.2 0-9.6 1.6-9.6 4.8v2.4h19.2v-2.4c0-3.2-6.4-4.8-9.6-4.8z"/></svg>
+      </div>
+      <div class="team-info">
+        <div class="team-name">Netta Habani</div>
+        <div class="team-role">MSc Student</div>
+        <div class="team-bio">Graduate student contributing to the lab's research on human antibody responses.</div>
+        <a href="mailto:nethab97@gmail.com" class="team-email">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          nethab97@gmail.com
+        </a>
+      </div>
+    </div>
+
+    <div class="team-card reveal reveal-delay-4">
+      <div class="team-avatar" aria-hidden="true" style="background:linear-gradient(135deg,#64748b,#475569)">
+        <svg width="72" height="72" viewBox="0 0 24 24" fill="rgba(255,255,255,0.3)"><path d="M12 12c2.7 0 4.8-2.1 4.8-4.8S14.7 2.4 12 2.4 7.2 4.5 7.2 7.2 9.3 12 12 12zm0 2.4c-3.2 0-9.6 1.6-9.6 4.8v2.4h19.2v-2.4c0-3.2-6.4-4.8-9.6-4.8z"/></svg>
+      </div>
+      <div class="team-info">
+        <div class="team-name">Hana Nachmani</div>
+        <div class="team-role">Administration Manager</div>
+        <div class="team-bio">Manages administrative operations for the lab, ensuring seamless coordination and institutional support.</div>
+        <a href="mailto:hanan@tauex.tau.ac.il" class="team-email">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          hanan@tauex.tau.ac.il
+        </a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ── Join ─────────────────────────────────────────────── -->
+<section id="join" aria-labelledby="join-heading">
+  <div class="section-tag">Open Positions</div>
+  <h2 class="section-title" id="join-heading">Join the Lab</h2>
+  <p class="section-sub">
+    We are always looking for talented, motivated researchers who want to tackle important problems in human immunity.
+    We welcome applicants from all backgrounds and actively foster a creative, inclusive academic environment.
+  </p>
+  <div class="join-positions">
+    <span class="join-pill">Rotation Students</span>
+    <span class="join-pill">Master's Students</span>
+    <span class="join-pill">PhD Students</span>
+    <span class="join-pill">Postdoctoral Researchers</span>
+  </div>
+  <a href="mailto:nfreund@tauex.tau.ac.il" class="btn btn-primary" style="position:relative;">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+    Get in Touch
+  </a>
+</section>
+
+<!-- ── Contact ──────────────────────────────────────────── -->
+<section id="contact" aria-labelledby="contact-heading">
+  <div class="section-tag">Contact</div>
+  <h2 class="section-title" id="contact-heading">Find Us</h2>
+  <p class="section-sub">Located in the Sackler Faculty of Medicine at Tel Aviv University.</p>
+
+  <div class="contact-grid">
+    <div>
+      <div class="contact-item">
+        <div class="contact-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        </div>
+        <div>
+          <div class="contact-label">Address</div>
+          <div class="contact-value">Sackler Faculty of Medicine, Room 801–802<br />Tel Aviv University, Tel Aviv 69978, Israel</div>
+        </div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        </div>
+        <div>
+          <div class="contact-label">Email</div>
+          <div class="contact-value"><a href="mailto:nfreund@tauex.tau.ac.il">nfreund@tauex.tau.ac.il</a></div>
+        </div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.37 2 2 0 0 1 3.58 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.56a16 16 0 0 0 6.29 6.29l.85-.85a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        </div>
+        <div>
+          <div class="contact-label">Phone</div>
+          <div class="contact-value">
+            <a href="tel:+972505170693">+972-50-5170693</a><br />
+            <a href="tel:+97236407644">+972-3-6407644</a>
+          </div>
+        </div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg>
+        </div>
+        <div>
+          <div class="contact-label">Twitter / X</div>
+          <div class="contact-value"><a href="https://twitter.com/freund_lab" target="_blank" rel="noopener noreferrer">@freund_lab</a></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="map-embed">
+      <!-- sandbox: allow-scripts needed for Maps interactivity; allow-same-origin
+           lets the iframe read its own cookies; no allow-forms / allow-popups
+           / allow-top-navigation to contain the embed's blast radius. -->
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3379.1!2d34.8016!3d32.1133!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x151d4b96e77e2e6d%3A0x7e9b9c3dd67a7d21!2sTel%20Aviv%20University%20Sackler%20Faculty%20of%20Medicine!5e0!3m2!1sen!2sil!4v1"
+        allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+        sandbox="allow-scripts allow-same-origin"
+        title="Freund Lab location">
+      </iframe>
+    </div>
+  </div>
+</section>
+
+<!-- ── Footer ───────────────────────────────────────────── -->
+<footer>
+  <div class="footer-logo">Freund Lab</div>
+  <div class="footer-sub">Department of Clinical Microbiology and Immunology · Sackler School of Medicine · Tel Aviv University</div>
+  <nav class="footer-links" aria-label="Footer navigation">
+    <a href="#home">Home</a>
+    <a href="#research">Research</a>
+    <a href="#publications">Publications</a>
+    <a href="#team">Team</a>
+    <a href="#join">Join Us</a>
+    <a href="#contact">Contact</a>
+    <a href="https://twitter.com/freund_lab" target="_blank" rel="noopener noreferrer">Twitter</a>
+  </nav>
+  <div class="footer-copy">&copy; <span id="year"></span> Freund Lab, Tel Aviv University. All rights reserved.</div>
+</footer>
+
+<script defer src="./src/main.js"></script>
+</body>
+</html>
