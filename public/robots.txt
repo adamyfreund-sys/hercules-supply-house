@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://freundlab.vercel.app/sitemap.xml
